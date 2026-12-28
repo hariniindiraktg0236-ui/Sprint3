@@ -92,7 +92,7 @@ async function getUser() {
         );
 
         if (response.status === 404) {
-            throw new Error("User Not Found");
+            throw new Error("User Not Found (404)");
         }
 
         if (!response.ok) {
