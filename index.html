@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dev Detective</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <h1>CodeScope</h1>
+        <p>Discover GitHub developer profiles</p>
+
+        <div class="search-box">
+            <input
+                type="text"
+                id="usernameInput"
+                placeholder="Enter GitHub username"
+            >
+            <button id="searchButton">Search</button>
+        </div>
+
+        <p id="loadingMessage" class="hidden">Loading...</p>
+        <p id="errorMessage" class="hidden"></p>
+
+        <section id="profileCard" class="hidden">
+            <img id="avatar" src="" alt="GitHub profile avatar">
+            <h2 id="name"></h2>
+            <p id="bio"></p>
+            <p>Joined: <span id="joinDate"></span></p>
+            <p>Portfolio: <a id="portfolioLink" href="#" target="_blank" rel="noopener noreferrer">Visit website</a></p>
+        </section>
+        <section id="repoSection" class="hidden">
+            <h2>Latest Repositories</h2>
+            <p id="totalStars">Total Stars: 0 ⭐</p>
+            <div id="repoList"></div>
+        </section>
+    </main>
+    <script src="script.js"></script>
+</body>
+</html>
