@@ -1,0 +1,150 @@
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color:#264653;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    padding: 50px 20px;
+}
+
+.container {
+    width: 100%;
+    max-width: 600px;
+    text-align: center;
+}
+
+h1 {
+    color:black;
+    margin-bottom: 10px;
+}
+
+.container > p {
+    color: #D4EAE5;
+    margin-bottom: 25px;
+}
+
+.search-box {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 25px;
+}
+
+.search-box input {
+    flex: 1;
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 16px;
+    min-width: 0;
+}
+
+.search-box button {
+    padding: 12px 20px;
+    background-color: #24292f;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.search-box button:hover {
+    background-color: #444c56;
+}
+
+#profileCard {
+    background-color: white;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#avatar {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    object-fit: cover;
+    margin-bottom: 15px;
+}
+
+#profileCard h2 {
+    margin-bottom: 10px;
+    color: #24292f;
+}
+
+#profileCard p {
+    margin: 10px 0;
+    color: #555;
+}
+
+#profileCard a {
+    color: #0969da;
+    text-decoration: none;
+}
+
+#profileCard a:hover {
+    text-decoration: underline;
+}
+
+.hidden {
+    display: none;
+}
+
+#errorMessage {
+    color: #d93025;
+    margin-bottom: 15px;
+}
+#repoSection {
+    background-color: white;
+    padding: 25px;
+    margin-top: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+#repoSection h2 {
+    margin-bottom: 20px;
+    color: #24292f;
+}
+
+.repo-item {
+    padding: 15px;
+    border-bottom: 1px solid #eee;
+    text-align: left;
+}
+
+.repo-item a {
+    color: #168A83;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.repo-item a:hover {
+    text-decoration: underline;
+}
+
+.repo-item p {
+    margin-top: 8px;
+    color: #666;
+    font-size: 14px;
+}
+#totalStars {
+    font-weight: bold;
+    color: #d18b00;
+    margin-bottom: 15px;
+}
+@media (max-width: 480px) {
+    .search-box {
+        flex-direction: column;
+    }
+
+    .search-box button {
+        width: 100%;
+    }
+}
